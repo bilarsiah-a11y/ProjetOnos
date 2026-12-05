@@ -3,8 +3,8 @@ POST http://localhost:5000/api/auth/register
 Content-Type: application/json
 
 {
-  "mail": "bilarsiah@gmail.com",
-  "mot_de_passe": "Test1234"
+  "mail": "lidiarasolonarivo@gmail.com",
+  "mot_de_passe": "lidia1234"
 }
 
 ### Connexion

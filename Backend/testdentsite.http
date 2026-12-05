@@ -1,11 +1,11 @@
-@tokenDentiste = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Niwicm9sZSI6ImRlbnRpc3RlIiwiaWF0IjoxNzkwNzUwMDE3LCJleHAiOjE3OTEzNTQ4MTd9.wq0T8W_CYnKEkiNgCOauE4LTx1umrDMNuCqFjHM4fpQ
+@tokenDentiste = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTAsInJvbGUiOiJkZW50aXN0ZSIsImlhdCI6MTc5NjQ2NTA2MCwiZXhwIjoxNzk3MDY5ODYwfQ.kNI2NtTmt4GFF4FRGiWYw7il_aexJrWSoFPmqYSQ8N8
 
 ### Connexion dentiste
 POST http://localhost:5000/api/auth/login
 Content-Type: application/json
 
 {
-  "mail": "tbilarsiah@gmail.com",
+  "mail": "basoanmbininapatricia@gmail.com",
   "mot_de_passe": "Test1234"
 }
 
@@ -22,11 +22,11 @@ Authorization: Bearer {{tokenDentiste}}
 Content-Type: application/json
 
 {
-  "nom": "Rakoto",
-  "prenom": "Jean",
-  "date_naissance": "1990-05-12",
-  "lieu_naissance": "Antananarivo",
-  "genre": "Homme",
+  "nom": "BASOANMBININA",
+  "prenom": "Fanja Patricia",
+  "date_naissance": "2006-11-06",
+  "lieu_naissance": "Mahabo",
+  "genre": "Femme",
   "adresse": "Lot 12 Analakely",
   "contact": "0341234567",
   "autre_contact": "0321234567",
